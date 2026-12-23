@@ -1,0 +1,5 @@
+# runtime/captured artifacts — never commit callback logs or payload maps
+oob.log
+payloads.jsonl
+www/
+__pycache__/
